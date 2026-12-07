@@ -155,7 +155,7 @@ The repository uses the shared [SciFY workflows](https://github.com/scify/.githu
 - `security.yml` runs on pull requests and every Monday: secret scanning, npm supply-chain checks, `composer audit`
   and `npm audit`.
 
-Dependabot opens pull requests for security updates only. `dependabot_auto_merge.yml` merges the minor and patch
+Dependabot opens pull requests for security updates only. `dependabot-auto-merge.yml` merges the minor and patch
 updates after the required checks pass.
 
 ## Releasing
