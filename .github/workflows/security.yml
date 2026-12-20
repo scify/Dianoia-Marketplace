@@ -18,13 +18,16 @@ permissions:
 
 jobs:
   security:
-    uses: scify/.github/.github/workflows/security.yml@v0.1
-    # with:
+    uses: scify/.github/.github/workflows/security.yml@be08dd6aeafbc55ecd46febd29075a973aa055c1 # v0.3.2
+    with:
     #   working-directory: .                          # e.g. frontend (the folder with package.json)
     #   php-version: '8.4'                            # e.g. '8.3' (runs composer audit)
-    #   composer-abandoned: report                    # e.g. fail, ignore
     #   npm-audit-level: high                         # e.g. moderate, critical
     #   npm-min-release-age: '7'                      # e.g. '14' (days, 7 or more)
     #   gitleaks-full-history: false                  # true: pull requests scan the full history too
     #   strict-dev-configs: false                     # true: fail on suspicious commands in dev tool configs
-    #   allowed-dev-scripts: ''                       # e.g. .claude/hooks/*.sh (one glob per line)
+      # Reviewed: the host command runs only ddev commands; the hook script runs in the container.
+      # One path or glob per line; `*` also matches `/`, so never .ddev/commands/*/*.
+      allowed-dev-scripts: |
+        .ddev/commands/host/coverage
+        .ddev/scripts/sync-node-version.sh
