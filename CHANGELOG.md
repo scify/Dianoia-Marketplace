@@ -8,6 +8,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [1.4.0] - 2026-12-20
+
 ### Changed
 
 - Node.js 22 is no longer supported: `engines` and `devEngines` allow Node.js 24.22.1+ and 26.12.1+. Node.js 22 ships
@@ -19,6 +21,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 - Composer packages with security advisories are updated where the fix is older than 7 days: `laravel/framework`
   13.46.0, `spomky-labs/cbor-php` 3.5.0, `spomky-labs/pki-framework` 1.6.4 and `web-auth/webauthn-lib` 5.3.19.
+- Dependabot security updates: `laravel/framework` 13.44.1, and the npm build tools `cross-spawn` and `minimatch`.
 
 ### Upgrade notes
 
@@ -164,7 +167,8 @@ This release changes how the application is built and configured. Before you dep
 
 The state of the application before release tags were introduced. It is not tagged.
 
-[Unreleased]: https://github.com/scify/Dianoia-Marketplace/compare/v1.3.0...HEAD
+[Unreleased]: https://github.com/scify/Dianoia-Marketplace/compare/v1.4.0...HEAD
+[1.4.0]: https://github.com/scify/Dianoia-Marketplace/compare/v1.3.0...v1.4.0
 [1.3.0]: https://github.com/scify/Dianoia-Marketplace/compare/v1.2.0...v1.3.0
 [1.2.0]: https://github.com/scify/Dianoia-Marketplace/compare/v1.1.0...v1.2.0
 [1.1.0]: https://github.com/scify/Dianoia-Marketplace/compare/57960ac...v1.1.0
