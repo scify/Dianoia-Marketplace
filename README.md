@@ -160,10 +160,11 @@ updates after the required checks pass.
 
 ## Releasing
 
-Releases follow [Semantic Versioning](https://semver.org/): increase the **major** version for changes that break
-users or deployments without a migration path, the **minor** version for new features and compatible changes, and the
-**patch** version for bug fixes only. The version is defined only in `package.json`; the app shows it in the footer.
-Releases are tagged `vX.Y.Z`. All changes are recorded in [CHANGELOG.md](CHANGELOG.md).
+Releases follow [Semantic Versioning](https://semver.org/): increase the **major** version for changes that break users
+or deployments without a migration path, the **minor** version for new features and compatible changes, and the
+**patch** version for bug fixes only. The version is defined only in `package.json`; the app shows it in the footer,
+with the short hash of the deployed commit (read from `.git`, or from a `REVISION` file that a deploy without `.git`
+writes). Releases are tagged `vX.Y.Z`. All changes are recorded in [CHANGELOG.md](CHANGELOG.md).
 
 `master` accepts changes only through pull requests with a passing `ci / CI` check (repository ruleset), so a release
 goes through a pull request. To release version `X.Y.Z` from an up-to-date `master` with green CI:

@@ -46,7 +46,7 @@
                         <p class="m-0">Created by <a target="_blank" href="https://www.scify.org/en/">SciFY</a>
                             @ {{ now()->year }}
                         </p>
-                        <p>version <b>{{ config('app.version') }}</b></p>
+                        <p>version <b>{{ config('app.version') }}</b>@if (config('app.commit')) ({{ config('app.commit') }})@endif</p>
 
                     </div>
                 </div>

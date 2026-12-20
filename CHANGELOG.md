@@ -8,6 +8,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+### Added
+
+- The footer shows the short hash of the deployed commit next to the version, for example `version 1.4.0 (e8d4008)`.
+  The app reads it from `.git` on the server, or from a `REVISION` file that a deploy without `.git` writes.
+
 ## [1.4.0] - 2026-12-20
 
 ### Changed

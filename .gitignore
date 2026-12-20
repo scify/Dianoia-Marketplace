@@ -34,3 +34,6 @@ resources/sass/*.css.map
 public/sitemap.xml
 public/google*.html
 .vscode/
+
+# Written by a deploy that copies files without .git (see config/app.php)
+/REVISION
