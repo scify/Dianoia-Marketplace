@@ -8,6 +8,19 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+### Changed
+
+- Node.js 22 is no longer supported: `engines` and `devEngines` allow Node.js 24.22.1+ and 26.12.1+. Node.js 22 ships
+  npm 10, which does not meet the required npm 11.19.1.
+- Composer 2.11 or newer is required (`require-dev`). `composer.json` sets a 7-day cooldown for new package releases
+  and fails `composer audit` on abandoned packages.
+
+### Upgrade notes
+
+- Use Composer 2.11 or newer on the server. An older Composer still runs `composer install --no-dev`, but it warns
+  that the lock file is not up to date.
+- DDEV 1.25.6 or newer is required (`ddev_version_constraint`); older DDEV versions keep an older Composer.
+
 ## [1.3.0] - 2026-11-24
 
 ### Added

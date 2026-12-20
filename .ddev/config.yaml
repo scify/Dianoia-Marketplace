@@ -3,6 +3,9 @@ type: laravel
 docroot: public
 php_version: "8.4"
 webserver_type: nginx-fpm
+# composer.json requires Composer 2.11. DDEV's default composer_version '2' installs the newest
+# 2.x when it builds the image, so an older DDEV keeps an older Composer. 1.25.6 is the first with Composer 2.11.
+ddev_version_constraint: ">= 1.25.6"
 router_http_port: "8080"
 router_https_port: "8443"
 xdebug_enabled: false
