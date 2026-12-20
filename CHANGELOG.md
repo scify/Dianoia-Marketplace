@@ -10,6 +10,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ### Changed
 
+- Node.js 22 is no longer supported: `engines` and `devEngines` allow Node.js 24.22.1+ and 26.12.1+. Node.js 22 ships
+  npm 10, which does not meet the required npm 11.19.1.
 - Composer 2.11 or newer is required (`require-dev`). `composer.json` sets a 7-day cooldown for new package releases
   and fails `composer audit` on abandoned packages.
 
