@@ -4,6 +4,7 @@ use App\Providers\AppServiceProvider;
 use App\Providers\EventServiceProvider;
 use App\Providers\FortifyServiceProvider;
 use App\Providers\RouteServiceProvider;
+use App\Utils\DeployedCommit;
 use Illuminate\Auth\AuthServiceProvider;
 use Illuminate\Auth\Passwords\PasswordResetServiceProvider;
 use Illuminate\Broadcasting\BroadcastServiceProvider;
@@ -119,6 +120,8 @@ return [
     'asset_url' => env('ASSET_URL', null),
     // The version is defined only in package.json (see "Releasing" in README.md).
     'version' => json_decode(file_get_contents(base_path('package.json')), true)['version'],
+    // The deployed commit: REVISION (written by a deploy without .git) or .git/HEAD.
+    'commit' => DeployedCommit::short(base_path()),
     'google_tag_manager_id' => env('GOOGLE_TAG_MANAGER_ID'),
     'userway_id' => env('USERWAY_ID'),
     /*
