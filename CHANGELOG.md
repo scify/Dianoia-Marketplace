@@ -15,6 +15,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - Composer 2.11 or newer is required (`require-dev`). `composer.json` sets a 7-day cooldown for new package releases
   and fails `composer audit` on abandoned packages.
 
+### Security
+
+- Composer packages with security advisories are updated where the fix is older than 7 days: `laravel/framework`
+  13.46.0, `spomky-labs/cbor-php` 3.5.0, `spomky-labs/pki-framework` 1.6.4 and `web-auth/webauthn-lib` 5.3.19.
+
 ### Upgrade notes
 
 - Use Composer 2.11 or newer on the server. An older Composer still runs `composer install --no-dev`, but it warns
