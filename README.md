@@ -97,7 +97,7 @@ it. To run the app without DDEV, see [Without DDEV](#without-ddev).
 
 ### Without DDEV
 
-You need PHP 8.4.1 or newer (with `pdo_mysql`, `pdo_sqlite` and `zip`), Composer, the Node.js version in `.nvmrc`
+You need PHP 8.4.1 or newer (with `pdo_mysql`, `pdo_sqlite` and `zip`), Composer 2.11 or newer, the Node.js version in `.nvmrc`
 (`nvm use`) and a MySQL server. Then run `composer setup`, set `DB_*`, `APP_URL` and the seed passwords in `.env`, run
 `php artisan migrate --seed`, and start `php artisan serve` and `npm run dev` in two terminals. DDEV rewrites
 `DB_*`, `APP_URL` and the mail settings in `.env`, so keep a separate copy of `.env` for each setup. The host and DDEV
@@ -210,7 +210,7 @@ Production is updated in place: run `git pull` on `master` in the app folder on 
 If the server's default `php` is older than 8.4.1, call the 8.4 binary (for example `php8.4`) in every `composer`
 and `artisan` command and in the cron entry. A deployment needs these steps:
 
-1. PHP 8.4.1 or newer on the server. On the build machine, the Node.js and npm versions that `engines` in
+1. PHP 8.4.1 or newer and Composer 2.11 or newer on the server. On the build machine, the Node.js and npm versions that `engines` in
    `package.json` allows (`.nvmrc` has the tested version); build the frontend with `npm ci && npm run build`. The
    build writes to `public/build`.
 2. `composer install --no-dev --optimize-autoloader`
