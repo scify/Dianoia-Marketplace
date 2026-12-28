@@ -18,7 +18,7 @@ permissions:
 
 jobs:
   security:
-    uses: scify/.github/.github/workflows/security.yml@be08dd6aeafbc55ecd46febd29075a973aa055c1 # v0.3.2
+    uses: scify/.github/.github/workflows/security.yml@13d84f2e990ebc04ba1aa1d2766643f4594054aa # v0.4.0
     with:
     #   working-directory: .                          # e.g. frontend (the folder with package.json)
     #   php-version: '8.4'                            # e.g. '8.3' (runs composer audit)
